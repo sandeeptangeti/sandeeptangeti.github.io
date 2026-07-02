@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sandeeo Tangeti — Senior Manager | Mobile and Internet Channels</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1B1F27;
+    --panel:#242A35;
+    --panel-2:#2C3341;
+    --off-white:#EDEDE8;
+    --muted:#8B93A1;
+    --steel:#4C7EA8;
+    --steel-bright:#6FA0C7;
+    --brass:#B08D57;
+    --border:rgba(237,237,232,0.09);
+    --radius:10px;
+  }
+
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+  }
+
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--off-white);
+    font-family:'Inter', sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  h1,h2,h3{
+    font-family:'Space Grotesk', sans-serif;
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+
+  .mono{
+    font-family:'JetBrains Mono', monospace;
+  }
+
+  a{color:var(--steel-bright);}
+
+  .wrap{
+    max-width:880px;
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* NAV */
+  nav{
+    position:sticky;
+    top:0;
+    z-index:50;
+    background:rgba(27,31,39,0.85);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--border);
+  }
+  nav .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding-top:16px;
+    padding-bottom:16px;
+  }
+  .nav-brand{
+    font-family:'Space Grotesk', sans-serif;
+    font-weight:600;
+    font-size:1rem;
+    letter-spacing:-0.01em;
+  }
+  .nav-links{
+    display:flex;
+    gap:28px;
+    list-style:none;
+    margin:0;
+    padding:0;
+  }
+  .nav-links a{
+    color:var(--muted);
+    text-decoration:none;
+    font-size:0.85rem;
+    font-family:'JetBrains Mono', monospace;
+    transition:color 0.2s ease;
+  }
+  .nav-links a:hover, .nav-links a:focus-visible{color:var(--off-white);}
+
+  section{
+    padding:96px 0;
+    border-bottom:1px solid var(--border);
+  }
+  section:last-of-type{border-bottom:none;}
+
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.78rem;
+    color:var(--brass);
+    letter-spacing:0.04em;
+    margin-bottom:14px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+  }
+  .eyebrow::before{
+    content:"";
+    display:inline-block;
+    width:16px;
+    height:1px;
+    background:var(--brass);
+  }
+
+  /* HERO */
+  .hero{
+    padding-top:80px;
+    padding-bottom:80px;
+  }
+  .hero h1{
+    font-size:clamp(2.4rem, 5vw, 3.6rem);
+    font-weight:700;
+    color:var(--off-white);
+  }
+  .hero .role{
+    font-size:clamp(1.05rem, 2vw, 1.3rem);
+    color:var(--steel-bright);
+    margin-top:10px;
+    font-weight:500;
+  }
+  .hero p.summary{
+    max-width:58ch;
+    color:var(--muted);
+    margin-top:20px;
+    font-size:1.02rem;
+  }
+
+  .readout{
+    margin-top:40px;
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    overflow:hidden;
+  }
+  .readout-row{
+    display:grid;
+    grid-template-columns:140px 1fr;
+    gap:16px;
+    padding:14px 20px;
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.86rem;
+    border-bottom:1px solid var(--border);
+  }
+  .readout-row:last-child{border-bottom:none;}
+  .readout-key{color:var(--muted);}
+  .readout-val{color:var(--off-white);}
+  .status-dot{
+    display:inline-block;
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#6FCF97;
+    margin-right:8px;
+    box-shadow:0 0 0 0 rgba(111,207,151,0.6);
+    animation:pulse 2.2s infinite;
+  }
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(111,207,151,0.5);}
+    70%{box-shadow:0 0 0 8px rgba(111,207,151,0);}
+    100%{box-shadow:0 0 0 0 rgba(111,207,151,0);}
+  }
+
+  .hero-cta{
+    margin-top:32px;
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+  }
+  .btn{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:11px 20px;
+    border-radius:8px;
+    font-size:0.9rem;
+    font-weight:500;
+    text-decoration:none;
+    border:1px solid transparent;
+    cursor:pointer;
+    font-family:'Inter', sans-serif;
+    transition:all 0.2s ease;
+  }
+  .btn-primary{
+    background:var(--brass);
+    color:#1B1F27;
+  }
+  .btn-primary:hover{background:#c39d68;}
+  .btn-secondary{
+    border-color:var(--border);
+    color:var(--off-white);
+  }
+  .btn-secondary:hover{border-color:var(--steel-bright); color:var(--steel-bright);}
+
+  /* SECTION HEADS */
+  .section-head{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    margin-bottom:44px;
+  }
+  .section-head h2{
+    font-size:1.6rem;
+    font-weight:600;
+  }
+
+  /* ABOUT */
+  .about-text{
+    color:var(--muted);
+    max-width:65ch;
+    margin-bottom:48px;
+  }
+  .skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:16px;
+  }
+  .skill-tag{
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.78rem;
+    color:var(--steel-bright);
+    background:rgba(76,126,168,0.12);
+    border:1px solid rgba(76,126,168,0.3);
+    padding:5px 12px;
+    border-radius:6px;
+  }
+
+  /* EXPERIENCE LOG */
+  .log-entry{
+    display:grid;
+    grid-template-columns:120px 1fr;
+    gap:24px;
+    padding:28px 0;
+    border-top:1px solid var(--border);
+  }
+  .log-entry:first-of-type{border-top:1px solid var(--border);}
+  .log-date{
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.8rem;
+    color:var(--muted);
+    padding-top:2px;
+  }
+  .log-body h3{
+    font-size:1.1rem;
+    font-weight:600;
+    color:var(--off-white);
+  }
+  .log-body .company{
+    color:var(--steel-bright);
+    font-size:0.92rem;
+    font-weight:500;
+    margin-top:2px;
+  }
+  .log-body p{
+    color:var(--muted);
+    font-size:0.94rem;
+    margin-top:10px;
+    max-width:60ch;
+  }
+  .log-tags{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+    margin-top:14px;
+  }
+  .log-tag{
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.72rem;
+    color:var(--muted);
+    border:1px solid var(--border);
+    padding:3px 9px;
+    border-radius:5px;
+  }
+
+  /* EDUCATION */
+  .edu{
+    margin-top:8px;
+    padding-top:28px;
+    border-top:1px solid var(--border);
+  }
+  .edu-item{display:flex; justify-content:space-between; gap:20px; padding:10px 0; flex-wrap:wrap;}
+  .edu-item .degree{color:var(--off-white); font-weight:500;}
+  .edu-item .school{color:var(--muted); font-size:0.9rem;}
+  .edu-item .year{font-family:'JetBrains Mono', monospace; color:var(--muted); font-size:0.82rem;}
+
+  /* BLOG */
+  .blog-list{display:flex; flex-direction:column;}
+  .blog-item{
+    display:block;
+    text-decoration:none;
+    color:inherit;
+    padding:26px 0;
+    border-top:1px solid var(--border);
+    transition:padding-left 0.2s ease;
+  }
+  .blog-item:last-child{border-bottom:1px solid var(--border);}
+  .blog-item:hover, .blog-item:focus-visible{padding-left:8px;}
+  .blog-meta{
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.78rem;
+    color:var(--muted);
+    margin-bottom:8px;
+  }
+  .blog-item h3{
+    font-size:1.15rem;
+    font-weight:600;
+    color:var(--off-white);
+  }
+  .blog-item:hover h3, .blog-item:focus-visible h3{color:var(--steel-bright);}
+  .blog-item p{
+    color:var(--muted);
+    font-size:0.93rem;
+    margin-top:8px;
+    max-width:65ch;
+  }
+
+  /* CONTACT */
+  .contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:56px;
+  }
+  .contact-links{display:flex; flex-direction:column; gap:14px;}
+  .contact-link{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 18px;
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:8px;
+    text-decoration:none;
+    color:var(--off-white);
+    font-size:0.92rem;
+    transition:border-color 0.2s ease;
+  }
+  .contact-link:hover, .contact-link:focus-visible{border-color:var(--steel-bright);}
+  .contact-link .label{color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:0.75rem;}
+
+  form{display:flex; flex-direction:column; gap:14px;}
+  label{
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.76rem;
+    color:var(--muted);
+    margin-bottom:6px;
+    display:block;
+  }
+  input, textarea{
+    width:100%;
+    background:var(--panel);
+    border:1px solid var(--border);
+    border-radius:8px;
+    padding:12px 14px;
+    color:var(--off-white);
+    font-family:'Inter', sans-serif;
+    font-size:0.92rem;
+  }
+  input:focus-visible, textarea:focus-visible, .btn:focus-visible, .nav-links a:focus-visible, .blog-item:focus-visible{
+    outline:2px solid var(--steel-bright);
+    outline-offset:2px;
+  }
+  textarea{resize:vertical; min-height:110px;}
+  .field{display:flex; flex-direction:column;}
+  .form-status{
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.82rem;
+    color:var(--muted);
+    min-height:20px;
+  }
+  .form-status.success{color:#6FCF97;}
+
+  footer{
+    padding:36px 0;
+    text-align:center;
+    color:var(--muted);
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.78rem;
+  }
+
+  @media (max-width: 700px){
+    section{padding:64px 0;}
+    .readout-row{grid-template-columns:110px 1fr;}
+    .log-entry{grid-template-columns:1fr; gap:8px;}
+    .contact-grid{grid-template-columns:1fr; gap:36px;}
+    .nav-links{gap:16px;}
+    .nav-links a{font-size:0.75rem;}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="nav-brand">Sandeep Tangeti</div>
+    <ul class="nav-links">
+      <li><a href="#about">about</a></li>
+      <li><a href="#experience">experience</a></li>
+      <li><a href="#blog">blog</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <h1>Sandeep Tangeti</h1>
+    <div class="role">Senior Software Engineer</div>
+    <p class="summary">I build reliable backend systems and developer tools, with a focus on distributed systems and clean, maintainable architecture. Currently based in Seattle, WA.</p>
+
+    <div class="readout">
+      <div class="readout-row">
+        <div class="readout-key">status</div>
+        <div class="readout-val"><span class="status-dot"></span>Open to new opportunities</div>
+      </div>
+      <div class="readout-row">
+        <div class="readout-key">location</div>
+        <div class="readout-val">Seattle, WA (Remote-friendly)</div>
+      </div>
+      <div class="readout-row">
+        <div class="readout-key">focus</div>
+        <div class="readout-val">Backend systems · Distributed infra · Developer tooling</div>
+      </div>
+      <div class="readout-row">
+        <div class="readout-key">experience</div>
+        <div class="readout-val">7 years</div>
+      </div>
+    </div>
+
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-primary">Get in touch</a>
+      <a href="#experience" class="btn btn-secondary">View experience</a>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow">ABOUT</div>
+    <div class="section-head"><h2>Background</h2></div>
+    <p class="about-text">
+      I'm a software engineer with 7 years of experience building and scaling backend systems, primarily in fintech and infrastructure-focused teams. I care most about correctness, clear abstractions, and building tools that make other engineers faster. Outside of work, I write about distributed systems, engineering practice, and the occasional side project.
+    </p>
+    <div class="skills">
+      <span class="skill-tag">Go</span>
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">TypeScript</span>
+      <span class="skill-tag">PostgreSQL</span>
+      <span class="skill-tag">Kubernetes</span>
+      <span class="skill-tag">AWS</span>
+      <span class="skill-tag">gRPC</span>
+      <span class="skill-tag">System Design</span>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow">EXPERIENCE</div>
+    <div class="section-head"><h2>Work history</h2></div>
+
+    <div class="log-entry">
+      <div class="log-date mono">2022 — Present</div>
+      <div class="log-body">
+        <h3>Senior Software Engineer</h3>
+        <div class="company">Northbridge Systems</div>
+        <p>Lead engineer on the payments infrastructure team. Redesigned the transaction processing pipeline to cut p99 latency by 40% and led migration to an event-driven architecture serving 2M+ daily transactions.</p>
+        <div class="log-tags">
+          <span class="log-tag">Go</span>
+          <span class="log-tag">Kafka</span>
+          <span class="log-tag">PostgreSQL</span>
+          <span class="log-tag">Team lead</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="log-entry">
+      <div class="log-date mono">2019 — 2022</div>
+      <div class="log-body">
+        <h3>Software Engineer</h3>
+        <div class="company">Verdant Cloud</div>
+        <p>Built internal developer tooling used by 40+ engineers, including a deployment platform that reduced release time from days to minutes. Owned the core API gateway service.</p>
+        <div class="log-tags">
+          <span class="log-tag">Python</span>
+          <span class="log-tag">Kubernetes</span>
+          <span class="log-tag">Terraform</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="log-entry">
+      <div class="log-date mono">2017 — 2019</div>
+      <div class="log-body">
+        <h3>Software Engineer, New Grad</h3>
+        <div class="company">Alderwood Technologies</div>
+        <p>Joined the platform team out of college. Worked on internal analytics services and contributed to the migration from a monolith to microservices.</p>
+        <div class="log-tags">
+          <span class="log-tag">Java</span>
+          <span class="log-tag">Microservices</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="edu">
+      <div class="eyebrow" style="margin-bottom:20px;">EDUCATION</div>
+      <div class="edu-item">
+        <div>
+          <div class="degree">B.S. in Computer Science</div>
+          <div class="school">University of Washington</div>
+        </div>
+        <div class="year mono">2013 — 2017</div>
+      </div>
+    </div>
+
+    <div class="edu">
+      <div class="eyebrow" style="margin-bottom:20px;">CERTIFICATIONS</div>
+      <div class="edu-item">
+        <div>
+          <div class="degree">AWS Certified Solutions Architect — Professional</div>
+          <div class="school">Amazon Web Services</div>
+        </div>
+        <div class="year mono">2023</div>
+      </div>
+      <div class="edu-item">
+        <div>
+          <div class="degree">Certified Kubernetes Administrator (CKA)</div>
+          <div class="school">Cloud Native Computing Foundation</div>
+        </div>
+        <div class="year mono">2022</div>
+      </div>
+      <div class="edu-item">
+        <div>
+          <div class="degree">Google Cloud Professional Data Engineer</div>
+          <div class="school">Google Cloud</div>
+        </div>
+        <div class="year mono">2021</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+  <div class="wrap">
+    <div class="eyebrow">BLOG</div>
+    <div class="section-head"><h2>Blog</h2></div>
+
+    <div class="blog-list">
+      <a class="blog-item" href="#">
+        <div class="blog-meta">2026.06.14 · 6 min read</div>
+        <h3>Why we moved our payments pipeline to an event-driven model</h3>
+        <p>A breakdown of the migration, the tradeoffs we hit, and what I'd do differently starting again from zero.</p>
+      </a>
+      <a class="blog-item" href="#">
+        <div class="blog-meta">2026.04.02 · 4 min read</div>
+        <h3>Notes on writing code reviews that actually help</h3>
+        <p>Some patterns I've found useful for giving feedback that's specific, kind, and gets acted on.</p>
+      </a>
+      <a class="blog-item" href="#">
+        <div class="blog-meta">2026.01.20 · 8 min read</div>
+        <h3>A practical guide to designing idempotent APIs</h3>
+        <p>Idempotency keys, retries, and the small design decisions that save you from 2am pages.</p>
+      </a>
+      <a class="blog-item" href="#">
+        <div class="blog-meta">2025.11.09 · 5 min read</div>
+        <h3>What seven years of on-call taught me about system design</h3>
+        <p>The failure modes that keep showing up, and how good design choices prevent most of them.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="eyebrow">CONTACT</div>
+    <div class="section-head"><h2>Get in touch</h2></div>
+
+    <div class="contact-grid">
+      <div class="contact-links">
+        <a class="contact-link" href="mailto:tangetisandeep@gmail.com">
+          <span>tangetisandeep@gmail.com</span>
+          <span class="label">email</span>
+        </a>
+        <a class="contact-link" href="#">
+          <span>linkedin.com/in/tangetisandeep</span>
+          <span class="label">linkedin</span>
+        </a>
+        <a class="contact-link" href="#">
+          <span>github.com/sandeeptangeti</span>
+          <span class="label">github</span>
+        </a>
+        <a class="contact-link" href="#">
+          <span>Seattle, WA</span>
+          <span class="label">location</span>
+        </a>
+      </div>
+
+      <form id="contactForm">
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Send message</button>
+        <div class="form-status" id="formStatus"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 Sandeep Tangeti — Built with care.
+</footer>
+
+<script>
+  const form = document.getElementById('contactForm');
+  const status = document.getElementById('formStatus');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    // This form is a static placeholder. Connect it to a service like
+    // Formspree, Netlify Forms, or your own backend to receive messages.
+    status.textContent = 'Message ready — connect this form to a backend or service (e.g. Formspree) to send it.';
+    status.classList.add('success');
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
